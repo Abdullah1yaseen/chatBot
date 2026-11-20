@@ -22,3 +22,9 @@ function sendMessage() {
 }
 
 sendButtn.onclick = sendMessage;
+
+messagInput.onkeydown = function (event) {
+    if (event.key === "Enter") {
+        sendMessage();
+    }
+}
