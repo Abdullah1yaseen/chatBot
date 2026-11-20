@@ -10,9 +10,9 @@ function addMessage(text, who) {
 }
 
 function sendMessage() {
-    var text = messagInput.ariaValueMax;
+    var text = messagInput.value;
 
-    if (text === "") {
+    if (text.trim() === "") {
         return
     }
 
