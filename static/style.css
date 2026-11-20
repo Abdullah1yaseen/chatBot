@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #080f1c;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Main Container */
+
+.chat-container {
+    width: 100%;
+    max-width: 1050px;
+    height: 750px;
+
+    background: linear-gradient(145deg, #111d2d, #0c1624);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+
+    padding: 45px;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.4),
+        0 0 40px rgba(0, 229, 160, 0.025);
+}
+
+/* Subtitle */
+
+.subtitle {
+    font-size: 16px;
+    color: #8999ad;
+    margin-bottom: 35px;
+    letter-spacing: 0.3px;
+}
+
+/* Chat Box */
+
+#chat-box {
+    flex: 1;
+    padding: 25px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+
+    font-size: 15px;
+    line-height: 1.9;
+    color: #d4deea;
+
+    overflow-y: auto;
+}
+
+/* Chat Input */
+
+.chat-input {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+
+    padding: 10px;
+
+    background: #0a1421;
+    border: 1px solid #26384a;
+    border-radius: 14px;
+
+    transition: 0.3s;
+}
+
+.chat-input:focus-within {
+    border-color: #00d99a;
+    box-shadow: 0 0 20px rgba(0, 217, 154, 0.08);
+}
+
+/* Input */
+
+.chat-input input {
+    flex: 1;
+
+    height: 48px;
+    padding: 0 15px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: #ffffff;
+    font-size: 15px;
+
+    min-width: 0;
+}
+
+.chat-input input::placeholder {
+    color: #63758a;
+}
+
+/* Send Button */
+
+.chat-input button {
+    height: 48px;
+    padding: 0 28px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #00e5a0, #00b98b);
+
+    color: #071a15;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.chat-input button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 229, 160, 0.2);
+}
+
+/* Scrollbar */
+
+#chat-box::-webkit-scrollbar {
+    width: 5px;
+}
+
+#chat-box::-webkit-scrollbar-thumb {
+    background: #304457;
+    border-radius: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .chat-container {
+        height: 90vh;
+        padding: 25px 18px;
+        border-radius: 15px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .chat-input {
+        gap: 6px;
+    }
+
+    .chat-input button {
+        padding: 0 17px;
+    }
+}
