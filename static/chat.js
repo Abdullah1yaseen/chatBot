@@ -8,3 +8,15 @@ function addMessage(text, who) {
     newMessage.innerText = text;
     chatBox.appendChild(newMessage);
 }
+
+function sendMessage() {
+    var text = messagInput.ariaValueMax;
+
+    if (text === "") {
+        return
+    }
+
+    addMessage(text, "user");
+    messagInput.value = "";
+    addMessage("i hear you, will connect this to flask later", "bot");
+}
