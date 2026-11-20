@@ -20,3 +20,5 @@ function sendMessage() {
     messagInput.value = "";
     addMessage("i hear you, will connect this to flask later", "bot");
 }
+
+sendButtn.onclick = sendMessage;
