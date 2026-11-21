@@ -1,8 +1,8 @@
 from flask import Flask, render_template, request, jsonify
 import os
 from dotenv import load_dotenv
-from openai import OpenAI
-
+from google import genai
+from google.genai import types, errors
 
 app = Flask(__name__)
 
