@@ -21,7 +21,11 @@ def chat():
     data = request.get_json()
     user_message = data.get("message", "")
 
-    reply = f"you said:{user_message}"
+    response = client.models.generate_content(
+        model="gemini-2.5-flash", contents=user_message
+    )
+
+    reply = response.text
     return jsonify({"reply": reply})
 
 
