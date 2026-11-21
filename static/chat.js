@@ -18,7 +18,19 @@ function sendMessage() {
 
     addMessage(text, "user");
     messagInput.value = "";
-    addMessage("i hear you, will connect this to flask later", "bot");
+    fetch("/chat", {
+        method: "POST",
+        headers: {
+            "Content-type": "application/json"
+        },
+        body: JSON.stringify({ message: text })
+    })
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (data) {
+            addMessage(data.reply, "bot");
+        })
 }
 
 sendButtn.onclick = sendMessage;
