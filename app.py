@@ -22,7 +22,7 @@ def chat():
     user_message = data.get("message", "")
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash", contents=user_message
+        model="gemini-3.5-flash-lite", contents=user_message
     )
 
     reply = response.text
