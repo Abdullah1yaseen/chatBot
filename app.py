@@ -10,7 +10,7 @@ def index():
 
 @app.route("/chat", methods=["POST"])
 def chat():
-    data = request.get_data()
+    data = request.get_json()
     user_message = data.get("message", "")
 
     reply = f"you said:{user_message}"
