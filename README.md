@@ -1,29 +1,21 @@
-Embedded Systems & IoT AI Chatbot
+# Embedded Systems & IoT AI Chatbot
 
-A specialized web-based AI assistant built with Flask and the Google Gemini API. It is designed to help engineers, students, and makers understand concepts and build real-world projects in Embedded Systems and IoT.
+A specialized web-based AI assistant built with **Flask** and the **Google Gemini API**. It is designed to help engineers, students, and makers understand concepts and build real-world projects in **Embedded Systems** and **IoT**.
 
-Features
+## Features
+- **Specialized Knowledge:** Tailored system instructions focused on ESP32/ESP-IDF, Arduino, Raspberry Pi, FreeRTOS, Embedded C/C++, Sensors, Electronics, MQTT, and Robotics.
+- **Step-by-Step Explanations:** Provides practical, accurate technical answers and breaks down programming concepts clearly.
+- **Clean Dark UI:** Responsive chat interface built with HTML, CSS, and vanilla JavaScript.
+- **Powered by Gemini:** Uses the `google-genai` SDK with the `gemini-3.5-flash-lite` model.
 
-Specialized Knowledge: Tailored system instructions focused on ESP32/ESP-IDF, Arduino, Raspberry Pi, FreeRTOS, Embedded C/C++, Sensors, Electronics, MQTT, and Robotics.
+## Tech Stack
+- **Backend:** Python, Flask
+- **AI Model:** Google Gemini API (`google-genai`)
+- **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
+- **Environment Management:** `python-dotenv`
 
-Step-by-Step Explanations: Provides practical, accurate technical answers and breaks down programming concepts clearly.
-
-Clean Dark UI: Responsive chat interface built with HTML, CSS, and vanilla JavaScript.
-
-Powered by Gemini: Uses the google-genai SDK with the gemini-3.5-flash-lite model.
-
-Tech Stack
-
-Backend: Python, Flask
-
-AI Model: Google Gemini API (google-genai)
-
-Frontend: HTML5, CSS3, JavaScript (Vanilla)
-
-Environment Management: python-dotenv
-
-Project Structure
-
+## Project Structure
+```text
 chatBot/
 ├── static/
 │   ├── chat.js         # Frontend logic & API communication
@@ -37,65 +29,3 @@ chatBot/
 ├── LICENSE             # MIT License
 ├── README.md           # Project documentation
 └── requirements.txt    # Python dependencies
-
-
-Getting Started
-
-Prerequisites
-
-Python 3.8 or higher
-
-A Google Gemini API key
-
-Installation
-
-Clone the repository:
-
-git clone https://github.com/Abdullah1yaseen/chatBot.git
-cd chatBot
-
-
-Create and activate a virtual environment (recommended):
-
-python -m venv venv
-
-
-On Linux/macOS:
-
-source venv/bin/activate
-
-
-On Windows:
-
-venv\Scripts\activate
-
-
-Install dependencies:
-
-pip install -r requirements.txt
-
-
-Set up environment variables:
-Create a .env file in the root directory (or copy .env.example) and add your Gemini API key:
-
-GEMINI_API_KEY=your_api_key_here
-
-
-Run the application:
-
-python app.py
-
-
-Open your browser and navigate to http://127.0.0.1:5000.
-
-Usage
-
-Type any question related to Embedded Systems, microcontrollers, electronics, or IoT protocols into the chat input and press Enter or click Send. For unrelated topics, the assistant will politely remind you of its specialization.
-
-Contributing
-
-Contributions are welcome! Feel free to open an issue or submit a pull request if you have suggestions for improvements or new features.
-
-License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
